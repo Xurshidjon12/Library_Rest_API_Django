@@ -142,6 +142,7 @@ class BookViewSet(viewsets.ModelViewSet):
 
 
 
+
 @api_view(['GET'])
 def book_list_view(request, *args, **kwargs):
     books = Book.objects.all()

@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "83b7b895865c4f085621b976c776fdf425de3b342a6521e1dd265e6e4fbf4406"
+            "sha256": "daeaabe40a137a4b5f1f0b2d03bcaa95c2f8d870cae15f937329cfa38637467b"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -74,6 +74,15 @@
             "index": "pypi",
             "markers": "python_version >= '3.10'",
             "version": "==1.21.18"
+        },
+        "gunicorn": {
+            "hashes": [
+                "sha256:378b26b9a38adcf4592f28828233c1716acc55e833ea06bf48719782efaa0d10",
+                "sha256:b1514965361c8b7e8107a80aa2a92636878df1ccfac6dd204a676426e04d9e3e"
+            ],
+            "index": "pypi",
+            "markers": "python_version >= '3.10'",
+            "version": "==27.0.1"
         },
         "importlib-resources": {
             "hashes": [
